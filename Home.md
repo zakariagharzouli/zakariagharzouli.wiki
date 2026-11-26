@@ -1,5 +1,7 @@
 # Zakaria Gharzouli et Residual Labs
 
+[Voir les 31 wikis publics](https://github.com/zakariagharzouli/zakariagharzouli/wiki/Index-des-wikis)
+
 Portail des projets publics et des travaux de recherche de Zakaria Gharzouli, fondateur de Residual Labs. Le README de ce dépôt est le profil public sur GitHub.
 
 ## Projets publics du laboratoire
